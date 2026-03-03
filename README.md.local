@@ -41,3 +41,8 @@ test phone number
 +12015550100
 test code
 424242
+
+https://grateful-ladybug-57.clerk.accounts.dev
+https://grateful-ladybug-57.clerk.accounts.dev/.well-known/jwks.json
+
+npx convex env set CLERK_ISSUER "$CLERK_ISSUER"
