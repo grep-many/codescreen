@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import "@stream-io/video-react-sdk/dist/css/styles.css";
 import "./globals.css";
 import { AppProvider } from "@/providers";
 import { Navbar } from "@/components";
+import { Toaster } from "@/components/ui/sonner";
+import { RedirectToSignIn, SignedIn, SignedOut } from "@clerk/nextjs";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -30,8 +33,14 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} mx-4 min-h-screen antialiased sm:mx-6 lg:mx-8`}
       >
         <AppProvider>
-          <Navbar />
-          {children}
+          <SignedIn>
+            <Toaster />
+            <Navbar />
+            {children}
+          </SignedIn>
+          <SignedOut>
+            <RedirectToSignIn />
+          </SignedOut>
         </AppProvider>
       </body>
     </html>

@@ -2,10 +2,11 @@
 import Link from "next/link";
 import { Button } from "./ui/button";
 import { SparklesIcon } from "lucide-react";
+import { useUserRole } from "@/hooks";
 
 export const DashboardButton = () => {
-  const isCandidate = false;
-  if (isCandidate) return;
+  const user = useUserRole();
+  if (!user || user.isCandidate) return;
   return (
     <Link href={"/dashboard"}>
       <Button className="gap-2 font-medium" size={"sm"}>

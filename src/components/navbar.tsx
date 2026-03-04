@@ -16,13 +16,13 @@ export const Navbar = () => (
         </span>
       </Link>
 
-      {/* <SignedIn> */}
-      <div className="ml-auto flex items-center space-x-4">
-        <DashboardButton />
-        <ModeToggle />
-        <UserButton />
-      </div>
-      {/* </SignedIn> */}
+      <SignedIn>
+        <div className="ml-auto flex items-center space-x-4">
+          <DashboardButton />
+          <ModeToggle />
+          <UserButton />
+        </div>
+      </SignedIn>
     </nav>
   </header>
 );
