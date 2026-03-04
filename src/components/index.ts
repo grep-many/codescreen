@@ -12,3 +12,4 @@ export * from "./meeting-setup";
 export * from "./recording-card";
 export * from "./user-info";
 export * from "./interview-schedule-ui";
+export * from "./comment-dialog";

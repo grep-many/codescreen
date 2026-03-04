@@ -2,7 +2,7 @@
 
 import { useUserRole } from "@/hooks";
 import { useRouter } from "next/navigation";
-import {LoaderUI,InterviewScheduleUI }from "@/components";
+import { LoaderUI, InterviewScheduleUI } from "@/components";
 
 function SchedulePage() {
   const router = useRouter();

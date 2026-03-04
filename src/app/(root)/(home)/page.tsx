@@ -4,7 +4,7 @@ import { QUICK_ACTIONS } from "@/constants";
 import { useUserRole } from "@/hooks/use-user-role";
 import { useQuery } from "convex/react";
 import { useState } from "react";
-import { api } from "../../../../convex/_generated/api";
+import { api } from "~/convex/_generated/api";
 import { useRouter } from "next/navigation";
 import { LoaderUI, ActionCard, MeetingCard, MeetingModal } from "@/components";
 import { Loader2Icon } from "lucide-react";

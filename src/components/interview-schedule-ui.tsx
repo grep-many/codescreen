@@ -2,8 +2,8 @@ import { useUser } from "@clerk/nextjs";
 import { useStreamVideoClient } from "@stream-io/video-react-sdk";
 import { useMutation, useQuery } from "convex/react";
 import { useState } from "react";
-import { api } from "../../convex/_generated/api"; 
-import {toast }from "sonner";
+import { api } from "../../convex/_generated/api";
+import { toast } from "sonner";
 import {
   Dialog,
   DialogHeader,
@@ -22,7 +22,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { Loader2Icon, XIcon } from "lucide-react";
-import {UserInfo,MeetingCard} from "@/components";
+import { UserInfo, MeetingCard } from "@/components";
 import { Calendar } from "@/components/ui/calendar";
 import { TIME_SLOTS } from "@/constants";
 
