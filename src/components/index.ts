@@ -10,3 +10,5 @@ export * from "./code-editor";
 export * from "./meeting-room";
 export * from "./meeting-setup";
 export * from "./recording-card";
+export * from "./user-info";
+export * from "./interview-schedule-ui";
