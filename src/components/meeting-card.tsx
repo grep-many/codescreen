@@ -1,5 +1,5 @@
 import { useMeetingActions } from "@/hooks";
-import { Doc } from "../../convex/_generated/dataModel";
+import { Doc } from "~/convex/_generated/dataModel";
 import { getMeetingStatus } from "@/lib";
 import { format } from "date-fns";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "./ui/card";

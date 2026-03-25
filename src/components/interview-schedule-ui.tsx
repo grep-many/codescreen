@@ -1,8 +1,9 @@
+"use client";
 import { useUser } from "@clerk/nextjs";
 import { useStreamVideoClient } from "@stream-io/video-react-sdk";
 import { useMutation, useQuery } from "convex/react";
 import { useState } from "react";
-import { api } from "../../convex/_generated/api";
+import { api } from "~/convex/_generated/api";
 import { toast } from "sonner";
 import {
   Dialog,
